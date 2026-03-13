@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sparkle & Shine Pressure Washing</title>
+    <style>
+        /* Reset & basic styles */
+        * {margin: 0; padding: 0; box-sizing: border-box;}
+        body {font-family: 'Open Sans', sans-serif; line-height: 1.6; color: #333;}
+        a {text-decoration: none; color: inherit;}
+        img {max-width: 100%; display: block;}
+
+        /* Header */
+        header {background: #3498db; color: #fff; padding: 20px 0; text-align: center;}
+        header h1 {font-size: 2.2rem; margin-bottom: 10px;}
+        header nav a {margin: 0 15px; font-weight: bold; color: #fff;}
+        header nav a:hover {text-decoration: underline;}
+
+        /* Hero */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1581091215361-39162ecf0e9d?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-align: center;
+        }
+        .hero h2 {font-size: 2rem; margin-bottom: 10px; text-shadow: 2px 2px 5px rgba(0,0,0,0.7);}
+        .hero p {font-size: 1.2rem; text-shadow: 1px 1px 4px rgba(0,0,0,0.7);}
+        .hero button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #2ecc71;
+            border: none;
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .hero button:hover {background: #27ae60;}
+
+        /* Sections */
+        section {padding: 50px 20px;}
+        h2 {text-align: center; margin-bottom: 30px; color: #3498db;}
+        .services, .pricing {display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;}
+        .service-card, .price-card {
+            background: #f4f4f4; 
+            padding: 20px; 
+            border-radius: 8px; 
+            width: 300px; 
+            text-align: center; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .service-card img {height: 200px; object-fit: cover; border-radius: 5px;}
+        .price-card h3 {margin-bottom: 10px; color: #2c3e50;}
+
+        /* About */
+        .about p {max-width: 800px; margin: 0 auto; text-align: center;}
+
+        /* Contact */
+        .contact form {max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px;}
+        .contact input, .contact textarea {padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem;}
+        .contact button {padding: 10px; background: #3498db; color: #fff; border: none; font-size: 1rem; cursor: pointer; border-radius: 5px;}
+        .contact button:hover {background: #2980b9;}
+
+        /* Footer */
+        footer {background: #2c3e50; color: #fff; text-align: center; padding: 20px;}
+        footer p {margin-bottom: 5px;}
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sparkle & Shine Pressure Washing</h1>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <h2>Driveways, Patios, Sidewalks & Backyards</h2>
+            <p>Fast, affordable, and professional cleaning services</p>
+            <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get a Free Quote</button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1560184897-d85f3ed14f90?auto=format&fit=crop&w=800&q=80" alt="Driveway Cleaning">
+                <h3>Driveways</h3>
+                <p>Remove dirt, oil, grime, and mold. Surface cleaner for fast, streak-free results.</p>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1560185003-0f8b04209d02?auto=format&fit=crop&w=800&q=80" alt="Sidewalk Cleaning">
+                <h3>Sidewalks</h3>
+                <p>Keep your walkways safe and clean. Concrete cleaning with professional equipment.</p>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1591035897816-8f18ffb00e96?auto=format&fit=crop&w=800&q=80" alt="Patio Cleaning">
+                <h3>Patios</h3>
+                <p>Restore patios and backyard spaces. Soft wash for wood, surface cleaner for concrete.</p>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1603301960415-d0c44d1b71f5?auto=format&fit=crop&w=800&q=80" alt="Backyard Cleaning">
+                <h3>Backyards</h3>
+                <p>Clean concrete pads, small patios, and backyard areas for a fresh, inviting look.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing">
+        <h2>Pricing</h2>
+        <div class="pricing">
+            <div class="price-card">
+                <h3>Driveway – Small</h3>
+                <p>$120 – $180</p>
+            </div>
+            <div class="price-card">
+                <h3>Driveway – Medium</h3>
+                <p>$180 – $250</p>
+            </div>
+            <div class="price-card">
+                <h3>Driveway – Large</h3>
+                <p>$250 – $400</p>
+            </div>
+            <div class="price-card">
+                <h3>Sidewalk (50–100 ft)</h3>
+                <p>$50 – $100</p>
+            </div>
+            <div class="price-card">
+                <h3>Patio – Small</h3>
+                <p>$80 – $150</p>
+            </div>
+            <div class="price-card">
+                <h3>Patio – Medium</h3>
+                <p>$150 – $250</p>
+            </div>
+            <div class="price-card">
+                <h3>Backyard – Small</h3>
+                <p>$100 – $200</p>
+            </div>
+            <div class="price-card">
+                <h3>Backyard – Medium/Large</h3>
+                <p>$200 – $350</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="about">
+            <p>At Sparkle & Shine Pressure Washing, we make your outdoor surfaces look brand new. Using professional-grade equipment and safe cleaning solutions, we get the job done efficiently and affordably. Our goal is to provide fast, high-quality service that keeps your driveways, patios, sidewalks, and backyards spotless.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact">
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" placeholder="Your Phone" required>
+                <textarea name="message" rows="5" placeholder="Service or Job Details"></textarea>
+                <button type="submit">Request a Free Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sparkle & Shine Pressure Washing</p>
+        <p>Phone: (555) 123-4567 | Email: sparkle.cleaning@example.com</p>
+    </footer>
+
+</body>
+</html>
